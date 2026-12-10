@@ -1,7 +1,27 @@
-# Drush Hour
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/brand/wordmark-on-dark.svg">
+    <img src="public/wordmark.svg" alt="Drush Hour" width="440">
+  </picture>
+</h1>
+
+<p align="center"><b>Drupal news you can finish.</b></p>
+
+<p align="center">
+  <a href="#run-it-on-your-computer">Run it</a> ·
+  <a href="#screenshots">Screenshots</a> ·
+  <a href="#brand">Brand</a> ·
+  <a href="docs/brochure/drush-hour-brochure.pdf">Brochure (PDF)</a>
+</p>
+
+<p align="center">
+  <a href="docs/screenshots/today.png"><img src="docs/screenshots/today.png" alt="The Today page: the day's edition with its lead article, the open sponsored line, the bid panel, the reader's follows and Rising" width="100%"></a>
+  <br><sub>The Today page, signed in as the Full demo test account (see <a href="#as-a-member">Sign in</a>), with the sample data.</sub>
+</p>
 
 Drush Hour is a Drupal news service for people who build and run Drupal sites. Instead of a feed that never ends,
-it puts together one finite edition a day, picked by editors and ordered by what you follow. It answers search
+it puts together one finite edition a day, picked by editors and ordered by what you follow, with up to five more
+from your follows. It answers search
 questions with numbered citations to the articles they come from. Members reply under every article and earn
 Standing for replies that help, and one sponsored line a day is sold by open auction.
 
@@ -19,6 +39,7 @@ The brochure gives the short version: [docs/brochure/drush-hour-brochure.pdf](do
 
 - [What it does](#what-it-does)
 - [What happens by itself](#what-happens-by-itself)
+- [Screenshots](#screenshots)
 - [Run it on your computer](#run-it-on-your-computer)
 - [Sign in](#sign-in)
 - [Claude (optional)](#claude-optional)
@@ -26,6 +47,7 @@ The brochure gives the short version: [docs/brochure/drush-hour-brochure.pdf](do
 - [Scripts](#scripts)
 - [Checks and tests](#checks-and-tests)
 - [How the code is laid out](#how-the-code-is-laid-out)
+- [Brand](#brand)
 - [Not done yet](#not-done-yet)
 - [Licence](#licence)
 
@@ -34,7 +56,7 @@ The brochure gives the short version: [docs/brochure/drush-hour-brochure.pdf](do
 ### For readers and members
 
 - **Today.** One edition a day, put together by 07:00 UTC. Editors choose the order. A signed-in member sees the
-  articles about what they follow first. The edition ends: there is no endless scroll.
+  articles about what they follow first, and up to five more from their follows that editors did not pick. The edition ends: there is no endless scroll.
 - **Follows.** Follow Drupal modules, Drupal versions, topics, companies, people and events. What you follow decides
   what comes first in Today and in the morning email.
 - **Articles and replies.** Every article has a thread under it. A new member's first three replies wait for an
@@ -94,6 +116,71 @@ While the server runs, a schedule does this without anyone on the desk:
 
 Each time is when a job falls due. The server checks every 15 minutes, counted from when it started, so a job runs
 up to 15 minutes after its time. Bidding itself closes at exactly 00:00 UTC: a bid placed after that is refused.
+
+## Screenshots
+
+Taken on 10 December 2026 from a local copy with the sample data and Claude off, signed in as the Full demo test
+account (Search as Test member). Admin is shown only up to its sign-in. Select a picture to see it full size.
+
+### Reading
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="docs/screenshots/welcome.png"><img src="docs/screenshots/welcome.png" alt="The first welcome screen: Drupal news you can finish"></a><br><b>Welcome.</b> The first screen a new member sees, before they choose what to follow.</td>
+<td width="50%" valign="top"><a href="docs/screenshots/follows.png"><img src="docs/screenshots/follows.png" alt="The Follows page with topics, Drupal versions and projects"></a><br><b>Follows.</b> Topics, Drupal versions and projects. They set the order of Today and the morning email, and add up to five articles the editors did not pick.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="docs/screenshots/article.png"><img src="docs/screenshots/article.png" alt="An article about WCAG 2.2 and Drupal admin themes"></a><br><b>An article.</b> With the people named in it and a box to propose a correction.</td>
+<td width="50%" valign="top"><a href="docs/screenshots/thread.png"><img src="docs/screenshots/thread.png" alt="The replies under an article, with tags on each reply"></a><br><b>Its thread.</b> Replies from people in the article come first, and members tag the ones that help.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="docs/screenshots/search.png"><img src="docs/screenshots/search.png" alt="A search answer quoted from one Drush Hour article, with its source"></a><br><b>Search.</b> An answer quoted from Drush Hour articles, with numbered sources. With Claude on, Claude writes the answer from the same articles.</td>
+<td width="50%" valign="top"><a href="docs/screenshots/forecasts.png"><img src="docs/screenshots/forecasts.png" alt="The Forecasts page with checked forecasts"></a><br><b>Forecasts.</b> Every forecast, how sure it was, and whether it came true.</td>
+</tr>
+</table>
+
+### Community
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="docs/screenshots/profile.png"><img src="docs/screenshots/profile.png" alt="A member profile with Standing by topic"></a><br><b>A profile.</b> Standing in each topic, with a receipt for every point.</td>
+<td width="50%" valign="top"><a href="docs/screenshots/card.png"><img src="docs/screenshots/card.png" alt="A Standing card signed by Drush Hour"></a><br><b>The Standing card.</b> Signed by Drush Hour. Its link shows whether the numbers in a shared copy were changed.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="docs/screenshots/rising.png"><img src="docs/screenshots/rising.png" alt="Rising in Drupal CMS, with the reason for each gain"></a><br><b>Rising.</b> Who gained the most Standing in a topic this week, and what earned it.</td>
+<td width="50%" valign="top"><a href="docs/screenshots/asks.png"><img src="docs/screenshots/asks.png" alt="The Asks page with open questions"></a><br><b>Asks.</b> Questions to the community, sorted by Hot, New or Top.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="docs/screenshots/ask.png"><img src="docs/screenshots/ask.png" alt="A question with its answers"></a><br><b>A question.</b> Its answers, with votes. The asker marks the one that solved it.</td>
+<td width="50%" valign="top"><a href="docs/screenshots/live.png"><img src="docs/screenshots/live.png" alt="The Live rooms page with an upcoming event"></a><br><b>Live.</b> A room for each event day. Organisers can send their programme to the editors.</td>
+</tr>
+</table>
+
+### Notifications and email
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="docs/screenshots/notifications.png"><img src="docs/screenshots/notifications.png" alt="The Notifications page with replies to the reader"></a><br><b>Notifications.</b> Replies to you. Security and Standing alerts have their own tabs, and security always comes first.</td>
+<td width="50%" valign="top"><a href="docs/screenshots/email.png"><img src="docs/screenshots/email.png" alt="The morning edition email for 8 December 2026"></a><br><b>The morning email.</b> The 07:00 UTC edition, for members who turn it on.</td>
+</tr>
+</table>
+
+### The sponsored line
+
+<table>
+<tr>
+<td colspan="2" valign="top"><a href="docs/screenshots/bid.png"><img src="docs/screenshots/bid.png" alt="The bid dialog for the sponsored line on Friday 11 December"></a><br><b>Bidding.</b> The bid dialog: your bid, the highest bid and how bidding works. It updates live for everyone who has it open.</td>
+</tr>
+</table>
+
+### Signing in
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="docs/screenshots/signin.png"><img src="docs/screenshots/signin.png" alt="The member sign-in page with the test accounts"></a><br><b>Sign in.</b> By email link. On your own computer, test accounts sign in with one click.</td>
+<td width="50%" valign="top"><a href="docs/screenshots/admin-signin.png"><img src="docs/screenshots/admin-signin.png" alt="The Admin sign-in page"></a><br><b>Admin.</b> Its own sign-in: a staff password, then a code from an authenticator app.</td>
+</tr>
+</table>
 
 ## Run it on your computer
 
@@ -203,7 +290,7 @@ three are needed.
 | Name | Needed | What it does |
 | --- | --- | --- |
 | `DATABASE_URL` | Yes | The Postgres database, for example `postgres://localhost:5432/drush_hour_dev`. |
-| `BETTER_AUTH_SECRET` | Yes | A long random string that signs sessions. `openssl rand -base64 32` |
+| `BETTER_AUTH_SECRET` | Yes | A long random string that signs sessions and Standing cards. Changing it makes cards already shared fail their check. `openssl rand -base64 32` |
 | `BETTER_AUTH_URL` | Yes | The address the site runs at, `http://localhost:3071` on your computer. |
 | `GITHUB_CLIENT_ID`, `GITHUB_CLIENT_SECRET` | No | Turns on "Sign in with GitHub". Without them the button is hidden. |
 | `CLAUDE_VIA` | No | `cli`, `api` or `off` (the value in `.env.example`). See [Claude (optional)](#claude-optional). |
@@ -264,9 +351,85 @@ npx playwright install chromium
 | `scripts/` | Sample data, Admin invites and the Claude scripts. |
 | `e2e/` | Playwright end-to-end tests. |
 | `docs/brochure/` | The two-page brochure, as a PDF. |
+| `docs/brand/` | The logo for dark backgrounds, the logo sheet and the colour swatches. |
+| `docs/screenshots/` | The screenshots in this README. |
 
 Built with Next.js 16 (App Router, Cache Components), React 19, PostgreSQL with Drizzle ORM, Better Auth, Tailwind
 CSS 4 and Playwright.
+
+## Brand
+
+<p><img src="docs/brand/logo-sheet.png" alt="The Drush Hour logo in indigo on white and in white on dark navy, and the browser-tab icon at 96, 48, 32 and 16 pixels" width="100%"></p>
+
+Drush Hour has its own look: indigo block letters, one accent colour, and Inter for all text. This section is for
+anyone adding a screen, an email or a picture. The code is the source: colours live in `src/app/globals.css` and
+the logo in `public/wordmark.svg`. If this section and the code disagree, the code wins.
+
+### Logo
+
+- Each letter is a solid block with a round cut-out, and the d and both h's send a thin stem above the row. The o is
+  a clock at 07:00, the hour the edition is ready.
+- `public/wordmark.svg` is for white backgrounds. Its cut-outs are filled white, so on grey or tinted backgrounds put
+  it on a white panel, as the sign-in page does.
+- `docs/brand/wordmark-on-dark.svg` is for dark backgrounds: white, with see-through cut-outs. Admin's navy menu
+  draws its own white copy (`src/components/admin/logo.tsx`) with the cut-outs filled `#0F172A`, so that copy suits
+  only that navy.
+- Use the files rather than typing the name in a font. The one exception is email: many email apps block SVG, so
+  the morning email sets "Drush Hour" in bold indigo text.
+- `src/app/icon.svg` is the browser-tab icon: a white clock face at seven on near-black `#111111`, which is not one
+  of the colour tokens.
+
+### Colour
+
+One accent, indigo `#4F46E5`. Everything else is slate grey and white, with green for a checked role and amber for
+warnings. The colours are Tailwind tokens in `src/app/globals.css`, used as `bg-accent`, `text-muted` and so on.
+
+|  | Token | Hex | Used for |
+| --- | --- | --- | --- |
+| <img src="docs/brand/swatches/accent.svg" width="48" height="24" alt=""> | `accent` | `#4F46E5` | The logo, main buttons, links and the focus ring |
+| <img src="docs/brand/swatches/accent-deep.svg" width="48" height="24" alt=""> | `accent-deep` | `#3730A3` | Link text and labels in indigo |
+| <img src="docs/brand/swatches/accent-soft.svg" width="48" height="24" alt=""> | `accent-soft` | `#EEF2FF` | Light indigo behind chips, tabs and highlights |
+| <img src="docs/brand/swatches/accent-line.svg" width="48" height="24" alt=""> | `accent-line` | `#C7D2FE` | Borders on light indigo |
+| <img src="docs/brand/swatches/ink.svg" width="48" height="24" alt=""> | `ink` | `#0F172A` | Headings, main text and dark buttons |
+| <img src="docs/brand/swatches/body.svg" width="48" height="24" alt=""> | `body` | `#334155` | Paragraph text |
+| <img src="docs/brand/swatches/muted.svg" width="48" height="24" alt=""> | `muted` | `#475569` | Dates, roles and notes |
+| <img src="docs/brand/swatches/faint.svg" width="48" height="24" alt=""> | `faint` | `#94A3B8` | Placeholder text in forms, and small icons |
+| <img src="docs/brand/swatches/line-strong.svg" width="48" height="24" alt=""> | `line-strong` | `#D5DBE3` | Outlines of buttons and fields |
+| <img src="docs/brand/swatches/line.svg" width="48" height="24" alt=""> | `line` | `#E5E7EB` | Card borders and dividers |
+| <img src="docs/brand/swatches/gap.svg" width="48" height="24" alt=""> | `gap` | `#F3F4F6` | The grey behind the cards |
+| <img src="docs/brand/swatches/wash.svg" width="48" height="24" alt=""> | `wash` | `#F8FAFC` | Hover and quiet backgrounds |
+| <img src="docs/brand/swatches/tick.svg" width="48" height="24" alt=""> | `tick` | `#16A34A` | The green tick for a checked role, and success icons |
+| <img src="docs/brand/swatches/warn.svg" width="48" height="24" alt=""> | `warn` | `#B45309` | Warnings and held items |
+| <img src="docs/brand/swatches/warn-soft.svg" width="48" height="24" alt=""> | `warn-soft` | `#FFFBEB` | Behind warnings |
+
+On white, `ink` (17.9:1), `body` (10.4:1), `accent-deep` (9.9:1), `muted` (7.6:1), `accent` (6.3:1) and `warn`
+(5.0:1) pass WCAG AA for normal text, which needs 4.5:1. `faint` (2.6:1) and `tick` (3.3:1) do not, so keep them
+off reading text.
+
+### Type
+
+- Inter for all text, loaded with `next/font` in `src/app/layout.tsx`. Only its Latin set is loaded, so letters
+  such as ł, ő or ș fall back to the system font.
+- Headings are bold or extra bold, and text is regular.
+- Article text is 17 px with a line height of 1.65 (`.prose-story` in `src/app/globals.css`).
+
+### Pictures
+
+Article pictures are drawings that carry the article's own facts, such as a version number, not stock photos. The
+sample ones are in `public/images/articles/`.
+
+### Voice
+
+Plain words that say what happens, and what does not. From the app:
+
+- "Drupal news you can finish." (Welcome)
+- "There is no feed of everything. Nothing here is ranked by clicks." (Follows)
+- "If nothing covers your question, the answer says so instead of guessing." (Search)
+- "Standing cannot be bought." (profiles and the Standing card)
+
+Sample content is always labelled "Sample data", and anything not yet confirmed sits in [square brackets]. Dates
+are written out, such as 10 Dec 2026. Times are given in UTC, except in Live rooms, where session times are local
+to the event.
 
 ## Not done yet
 
