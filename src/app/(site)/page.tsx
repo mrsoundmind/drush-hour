@@ -19,7 +19,7 @@ import { Tour } from "@/components/tour/tour";
 import { ButtonLink, Card } from "@/components/ui";
 import { utcDate } from "@/lib/dates";
 import { getYesterdaysRoom } from "@/lib/live";
-import { getRunningSponsor } from "@/lib/sponsor";
+import { getRunningSponsor, openAuctionDate } from "@/lib/sponsor";
 import {
   eventOnToday,
   getEdition,
@@ -97,7 +97,7 @@ export default async function TodayPage({ searchParams }: PageProps<"/">) {
           {/* SP-01, SP-04: one sponsored line at the top, set apart from the articles and never part of the edition.
               Always there: on a day nobody won it shows the open spot (board T1), and a line that starts at 00:00 UTC
               appears live. */}
-          <SponsoredSlot ad={sponsor} />
+          <SponsoredSlot ad={sponsor} openDate={openAuctionDate()} />
 
           {/* No edition title or intro above the lead, as on the App-Today board. Editors still write them on the
               Desk. */}
