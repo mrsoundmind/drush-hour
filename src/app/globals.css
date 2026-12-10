@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+/* Drush Hour tokens, taken from the canvas boards. One accent only. */
+@theme {
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --color-ink: #0f172a;
+  --color-body: #334155;
+  --color-muted: #475569;
+  --color-faint: #94a3b8;
+  --color-line: #e5e7eb;
+  --color-line-strong: #d5dbe3;
+  --color-gap: #f3f4f6;
+  --color-wash: #f8fafc;
+  --color-accent: #4f46e5;
+  --color-accent-deep: #3730a3;
+  --color-accent-soft: #eef2ff;
+  --color-accent-line: #c7d2fe;
+  --color-tick: #16a34a;
+  --color-warn: #b45309;
+  --color-warn-soft: #fffbeb;
+}
+
+html {
+  color-scheme: light;
+}
+
+body {
+  background: #ffffff;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+/* While the bid dialog is open, the page behind it stays still. */
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+
+/* Story bodies: plain paragraphs and subheads only. */
+.prose-story p {
+  margin: 0 0 1rem;
+  line-height: 1.65;
+  color: var(--color-body);
+  font-size: 1.0625rem;
+}
+.prose-story h2 {
+  margin: 1.75rem 0 0.5rem;
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--color-ink);
+}
+
+/* Sign-in (canvas board S3): rows of real headlines and topics drift behind the card. Still for reduced motion. */
+@keyframes dh-drift-l {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+@keyframes dh-drift-r {
+  from {
+    transform: translateX(-50%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dh-row {
+    animation: none !important;
+  }
+}

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 628" width="1200" height="628" font-family="Inter, system-ui, sans-serif">
+<defs><linearGradient id="b2bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4F46E5" /><stop offset="1" stop-color="#312E81" /></linearGradient></defs>
+<rect width="1200" height="628" fill="url(#b2bg)" />
+<text x="72" y="104" font-size="30" font-weight="700" letter-spacing="3" fill="#C7D2FE">DRUPAL ASSOCIATION</text>
+<g fill="none" stroke="#A5B4FC" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round">
+<path d="M416 196C540 196 520 314 636 314" /><path d="M416 314H636" /><path d="M416 432C540 432 520 314 636 314" />
+</g>
+<g font-size="24" font-weight="600" fill="#FFFFFF">
+<g transform="translate(72 150)"><rect width="344" height="92" rx="16" fill="#FFFFFF" fill-opacity="0.12" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="2" /><circle cx="30" cy="46" r="7" fill="#A5B4FC" /><text x="52" y="54">drupal.org</text></g>
+<g transform="translate(72 268)"><rect width="344" height="92" rx="16" fill="#FFFFFF" fill-opacity="0.12" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="2" /><circle cx="30" cy="46" r="7" fill="#A5B4FC" /><text x="52" y="54">association.drupal.org</text></g>
+<g transform="translate(72 386)"><rect width="344" height="92" rx="16" fill="#FFFFFF" fill-opacity="0.12" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="2" /><circle cx="30" cy="46" r="7" fill="#A5B4FC" /><text x="52" y="54">events.drupal.org</text></g>
+</g>
+<g transform="translate(640 112)">
+<rect width="488" height="404" rx="20" fill="#FFFFFF" />
+<path d="M0 20a20 20 0 0 1 20-20h448a20 20 0 0 1 20 20v34H0z" fill="#EEF2FF" />
+<circle cx="32" cy="27" r="7" fill="#C7D2FE" /><circle cx="56" cy="27" r="7" fill="#C7D2FE" /><circle cx="80" cy="27" r="7" fill="#C7D2FE" />
+<text x="36" y="132" font-size="46" font-weight="800" letter-spacing="-1.5" fill="#0F172A">One website</text>
+<rect x="36" y="168" width="360" height="14" rx="7" fill="#E5E7EB" /><rect x="36" y="198" width="300" height="14" rx="7" fill="#E5E7EB" />
+<rect x="36" y="246" width="128" height="96" rx="12" fill="#EEF2FF" /><rect x="180" y="246" width="128" height="96" rx="12" fill="#EEF2FF" /><rect x="324" y="246" width="128" height="96" rx="12" fill="#EEF2FF" />
+<rect x="36" y="362" width="150" height="20" rx="10" fill="#4F46E5" />
+</g>
+</svg>

@@ -1,0 +1,49 @@
+{
+  "name": "drush-hour-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3071",
+    "build": "next build",
+    "start": "next start -p 3071",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "db:seed": "tsx --env-file=.env.local scripts/seed.ts",
+    "db:reset": "npm run db:migrate && npm run db:seed",
+    "test:e2e": "playwright test",
+    "admin:invite": "tsx --env-file=.env.local scripts/admin-invite.ts",
+    "claude:run": "tsx --env-file=.env.local --conditions=react-server scripts/claude-run.ts",
+    "claude:recheck": "tsx --env-file=.env.local --conditions=react-server scripts/recheck-articles.ts",
+    "test": "tsx --test src/lib/claude/claimcheck-core.test.ts",
+    "db:remove-samples": "tsx --env-file=.env.local --conditions=react-server scripts/remove-samples.ts",
+    "claude:relevance-check": "tsx --env-file=.env.local --conditions=react-server scripts/relevance-test.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0",
+    "better-auth": "^1.7.29",
+    "drizzle-orm": "^0.45.4",
+    "lucide-react": "^1.87.0",
+    "next": "16.5.0",
+    "postgres": "^4.2.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "server-only": "^0.0.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "dotenv": "^18.0.10",
+    "drizzle-kit": "^0.31.11",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.0",
+    "tailwindcss": "4.3.3",
+    "tsx": "^4.23.15",
+    "typescript": "^5"
+  }
+}

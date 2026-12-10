@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 628" width="1200" height="628" font-family="Inter, system-ui, sans-serif">
+<rect width="1200" height="628" fill="#F0FDFA" />
+<circle cx="620" cy="314" r="300" fill="#CCFBF1" opacity="0.7" />
+<text x="72" y="104" font-size="30" font-weight="700" letter-spacing="3" fill="#0F766E">LOCALGOV DRUPAL</text>
+<g transform="translate(86 160)">
+<rect x="22" y="14" width="250" height="300" rx="16" fill="#FFFFFF" stroke="#99F6E4" stroke-width="2" transform="rotate(6 147 164)" />
+<rect x="10" y="6" width="250" height="300" rx="16" fill="#FFFFFF" stroke="#99F6E4" stroke-width="2" transform="rotate(-4 135 156)" />
+<rect width="260" height="310" rx="16" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="2" />
+<text x="28" y="62" font-size="30" font-weight="800" fill="#134E4A">FOI request</text>
+<rect x="28" y="92" width="200" height="14" rx="7" fill="#CCFBF1" /><rect x="28" y="120" width="170" height="14" rx="7" fill="#CCFBF1" /><rect x="28" y="148" width="190" height="14" rx="7" fill="#CCFBF1" /><rect x="28" y="196" width="120" height="14" rx="7" fill="#CCFBF1" />
+<rect x="28" y="248" width="96" height="30" rx="15" fill="#0F766E" />
+</g>
+<path d="M370 314h74" stroke="#0F766E" stroke-width="5" stroke-linecap="round" /><path d="M432 300l16 14-16 14" fill="none" stroke="#0F766E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<g fill="none" stroke="#5EEAD4" stroke-width="4"><path d="M780 314C880 314 880 170 968 170" /><path d="M780 314H968" /><path d="M780 314C880 314 880 458 968 458" /></g>
+<rect x="460" y="214" width="320" height="200" rx="28" fill="#0F766E" />
+<text x="492" y="276" font-size="28" font-weight="600" fill="#99F6E4">Shared</text>
+<text x="492" y="328" font-size="40" font-weight="800" letter-spacing="-1" fill="#FFFFFF">disclosure</text>
+<text x="492" y="376" font-size="40" font-weight="800" letter-spacing="-1" fill="#FFFFFF">module</text>
+<g transform="translate(500 446)"><rect width="240" height="56" rx="28" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2" /><text x="120" y="37" text-anchor="middle" font-size="25" font-weight="700" fill="#92400E">Funding sought</text></g>
+<g fill="#FFFFFF" stroke="#5EEAD4" stroke-width="3"><circle cx="1032" cy="170" r="62" /><circle cx="1032" cy="314" r="62" /><circle cx="1032" cy="458" r="62" /></g>
+<g fill="#0F766E">
+<g transform="translate(1000 140)"><path d="M0 18 32 0l32 18z" /><rect x="6" y="22" width="8" height="28" /><rect x="22" y="22" width="8" height="28" /><rect x="38" y="22" width="8" height="28" /><rect x="52" y="22" width="8" height="28" /><rect x="0" y="52" width="64" height="8" rx="2" /></g>
+<g transform="translate(1000 284)"><path d="M0 18 32 0l32 18z" /><rect x="6" y="22" width="8" height="28" /><rect x="22" y="22" width="8" height="28" /><rect x="38" y="22" width="8" height="28" /><rect x="52" y="22" width="8" height="28" /><rect x="0" y="52" width="64" height="8" rx="2" /></g>
+<g transform="translate(1000 428)"><path d="M0 18 32 0l32 18z" /><rect x="6" y="22" width="8" height="28" /><rect x="22" y="22" width="8" height="28" /><rect x="38" y="22" width="8" height="28" /><rect x="52" y="22" width="8" height="28" /><rect x="0" y="52" width="64" height="8" rx="2" /></g>
+</g>
+</svg>
