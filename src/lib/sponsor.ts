@@ -224,12 +224,6 @@ export async function getAuctionView(viewerId: string | null): Promise<AuctionVi
   return { auction, mine: viewerId ? await readMyBids(viewerId, auction.date, now) : null };
 }
 
-// The date open for bids, read at request time, for the open spot on Today when nobody won (board T1).
-export async function getOpenAuctionDate(): Promise<string> {
-  await io();
-  return openAuctionDate();
-}
-
 // The line running on a date (today unless given). Nothing runs before the date's bidding closes at 00:00 UTC.
 export async function getRunningSponsor(date?: string): Promise<RunningLine | null> {
   await io();
